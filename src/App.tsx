@@ -1,24 +1,23 @@
 import React from 'react';
-import logo from './logo.svg';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
+    <div className="app-shell">
+      <a href="https://hackclub.com" target="_blank" rel="noreferrer">
+        <img
+          className="site-flag"
+          src={`${process.env.PUBLIC_URL}/assset/flag-orpheus-left.svg`}
+          alt="Orpheus flag"
+        />
+      </a>
+
+      <main className="content">
+        <h1>Hackanomous</h1>
         <p>
-          Edit <code>src/App.tsx</code> and save to reload.
+          a wonderful ysws!
         </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      </main>
     </div>
   );
 }
