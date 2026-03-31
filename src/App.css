@@ -43,6 +43,33 @@
   line-height: 1.6;
 }
 
+.site-nav {
+  display: flex;
+  gap: 14px;
+  margin: 0 0 18px;
+}
+
+.site-nav a {
+  color: #111111;
+  text-decoration: underline;
+  font-size: 0.95rem;
+}
+
+.faq-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
+
+.faq-list li + li {
+  margin-top: 16px;
+}
+
+.faq-list strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
 @media (max-width: 640px) {
   .app-shell {
     padding-top: 110px;

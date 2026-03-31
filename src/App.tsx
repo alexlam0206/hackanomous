@@ -1,7 +1,11 @@
 import React from 'react';
 import './App.css';
+import FaqPage from './pages/FaqPage';
 
 function App() {
+  const path = window.location.pathname.toLowerCase();
+  const isFaqPage = path === '/faq' || path === '/faq/';
+
   return (
     <div className="app-shell">
       <a href="https://hackclub.com" target="_blank" rel="noreferrer">
@@ -13,10 +17,19 @@ function App() {
       </a>
 
       <main className="content">
-        <h1>Hackanomous</h1>
-        <p>
-          a wonderful ysws!
-        </p>
+        <nav className="site-nav">
+          <a href="/">Home</a>
+          <a href="/faq">FAQ</a>
+        </nav>
+
+        {isFaqPage ? (
+          <FaqPage />
+        ) : (
+          <>
+            <h1>Hackanomous</h1>
+            <p>a wonderful ysws!</p>
+          </>
+        )}
       </main>
     </div>
   );
